@@ -1,0 +1,7 @@
+.DS_Store
+
+__temp*__pycache__/
+*.pyc
+.idea/
+*.swp
+*.swo
